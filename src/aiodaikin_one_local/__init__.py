@@ -23,7 +23,7 @@ from .models import (
     detect_capabilities,
 )
 
-__version__ = "0.0.0.dev0"
+__version__ = "2026.12.1"
 
 __all__ = [
     "DEFAULT_PORT",
