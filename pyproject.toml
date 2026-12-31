@@ -29,7 +29,6 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "aioresponses>=0.7",
     "mypy>=1.11",
     "pytest>=8.0",
     "pytest-asyncio>=0.24",
@@ -63,4 +62,5 @@ show_error_codes = true
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
 testpaths = ["tests"]
